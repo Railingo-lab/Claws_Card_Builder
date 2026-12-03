@@ -1,0 +1,537 @@
+{
+ "_about": "Card Blank Builder config. Paths are relative to the CardStudio folder. Colours are #rrggbb. Palettes were sampled from assets/blanks/<type>_gold.jpg by sample_palettes.py on 2026-11-30 (German/Soviet frame stops hand-trimmed: their old blanks put trim pixels in the tails). See README.md. 2026-11-30 13:01: frame art for 6 types (German/Soviet stay on fabric), RELIGION/SHADOW icons on 'ring' without scaling, trim bevel/shine defaults (spec_gain added after the tone match). Per-type keys the editor writes: seed, salts {frame, art, box}, trim {..., seed_salt}.",
+ "seed": 1216,
+ "mask_dir": "assets/art/masks/sections/psychic",
+ "masks": {
+  "frame": "frame_mask_3.png",
+  "outlines": "outlines_mask_3.png",
+  "trim": "psychic_trim_mask_3.png",
+  "art": "art_mask.png",
+  "banner": "banner_mask.png",
+  "title": "title_mask.png",
+  "type": "type_mask.png",
+  "power": "power_mask.png",
+  "description": "description_mask.png",
+  "icon_left": "icon_left_mask.png",
+  "icon_right": "icon_right_mask.png"
+ },
+ "lilly": "assets/ref/lilly_master_psychic_gold.jpg",
+ "outline_colour": "#0c0508",
+ "lilly_boxes": {
+  "art": [127, 213, 1089, 1095],
+  "name": [249, 145, 967, 261],
+  "type": [100, 1107, 752, 1227],
+  "power": [946, 1171, 170],
+  "description": [112, 1241, 1104, 1535]
+ },
+ "qc": {
+  "box_tolerance_px": 6
+ },
+ "trim": {
+  "metal": "gold",
+  "tone_target": [175, 34],
+  "ribbon_radius": 4.0,
+  "bump": 6.0,
+  "light": [-0.5, -0.6, 0.62],
+  "shine": 16,
+  "wear": 1.0,
+  "undulation": 0.18,
+  "spiral_height": 3.2,
+  "spirals": [[770, 1135, 13, 1.0], [770, 1207, 13, 1.0]],
+  "spec_gain": 40
+ },
+ "materials": {
+  "blood": {
+   "image": "assets/art/textures/blood.jpg",
+   "pattern": 0.45,
+   "min_mean": 45,
+   "min_sd": 18,
+   "code_style": "gloss"
+  },
+  "stone": {
+   "image": "assets/art/textures/stone.jpg",
+   "crop": [0.25, 0.25, 0.75, 0.75],
+   "pattern": 0.45,
+   "code_style": "speckle"
+  },
+  "wood": {
+   "image": "assets/art/textures/wood.jpg",
+   "crop": [0.32, 0.32, 0.68, 0.68],
+   "pattern": 0.45,
+   "code_style": "grain"
+  },
+  "amethyst": {
+   "image": "assets/art/textures/Amethyst.jpg",
+   "pattern": 0.3,
+   "code_style": "facets"
+  },
+  "diamond": {
+   "image": "assets/art/textures/diamond.jpg",
+   "pattern": 0.3,
+   "code_style": "facets"
+  },
+  "peridot": {
+   "image": "assets/art/textures/Peridot.jpg",
+   "pattern": 0.3,
+   "code_style": "facets"
+  },
+  "ruby": {
+   "image": "assets/art/textures/ruby.jpg",
+   "pattern": 0.3,
+   "code_style": "facets"
+  },
+  "sapphire": {
+   "image": "assets/art/textures/sapphire.jpg",
+   "pattern": 0.3,
+   "code_style": "facets"
+  },
+  "tanzanite": {
+   "image": "assets/art/textures/Tanzanite.jpg",
+   "pattern": 0.3,
+   "code_style": "facets"
+  },
+  "topaz": {
+   "image": "assets/art/textures/Topaz.jpg",
+   "pattern": 0.3,
+   "code_style": "facets"
+  },
+  "emerald_gem": {
+   "image": "assets/art/textures/emerald.jpg",
+   "pattern": 0.3,
+   "code_style": "facets"
+  }
+ },
+ "rarities": {
+  "wood": {
+   "trim": {
+    "metal": "wood",
+    "detail": "code"
+   }
+  },
+  "stone": {
+   "trim": {
+    "metal": "stone"
+   }
+  },
+  "iron": {
+   "trim": {
+    "metal": "iron"
+   }
+  },
+  "silver": {
+   "trim": {
+    "metal": "silver"
+   }
+  },
+  "gold": {
+   "trim": {}
+  },
+  "blood": {
+   "trim": {
+    "metal": "blood",
+    "detail": "code"
+   }
+  }
+ },
+ "gems": {
+  "ruby_lilly": {
+   "type": "psychic",
+   "character": "Lilly",
+   "trim": {
+    "metal": "ruby",
+    "brightness": 58.2,
+    "contrast": 11.5,
+    "saturation": 0.76,
+    "hue": -13.4
+   }
+  },
+  "amethyst_isabella": {
+   "type": "magic",
+   "character": "Isabella",
+   "trim": {
+    "metal": "amethyst",
+    "brightness": 65.5,
+    "contrast": 31.3,
+    "saturation": 0.46,
+    "hue": 9.2
+   }
+  },
+  "tanzanite_ida": {
+   "type": "shadow",
+   "character": "Ida",
+   "trim": {
+    "metal": "tanzanite",
+    "brightness": 65.9,
+    "contrast": 33.0,
+    "saturation": 0.4,
+    "hue": -1.9
+   }
+  },
+  "diamond_andreas": {
+   "type": "physical",
+   "character": "Andreas",
+   "trim": {
+    "metal": "diamond",
+    "brightness": 53.1,
+    "contrast": 40.0,
+    "saturation": 0.98,
+    "hue": -4.8
+   },
+   "icon": {"image": "assets/icons/andreas_bone_hand_samuel_cut.png", "image_kind": "emblem", "image_size": 1.0, "nudge": [0, 26]}
+  },
+  "topaz_grigori": {
+   "type": "religion",
+   "character": "Grigori",
+   "trim": {
+    "metal": "topaz",
+    "brightness": 59.4,
+    "contrast": 40.0,
+    "saturation": 0.8,
+    "hue": 12.0
+   }
+  },
+  "peridot_damian": {
+   "type": "physical",
+   "character": "Damian",
+   "trim": {
+    "metal": "peridot",
+    "brightness": 61.8,
+    "contrast": 36.9,
+    "saturation": 0.74,
+    "hue": -14.6
+   },
+   "icon": {"image": "assets/icons/physical_fist_samuel_cut.png", "image_kind": "emblem", "image_size": 0.8, "nudge": [0, 12]}
+  },
+  "emerald_chadovsky": {
+   "type": "chivalry",
+   "character": "Chadovsky",
+   "trim": {
+    "metal": "emerald_gem",
+    "brightness": 69.2,
+    "contrast": 32.3,
+    "saturation": 1.65,
+    "hue": -11.0
+   }
+  }
+ },
+ "owners": {
+  "physical_damian": {"type": "physical", "character": "Damian", "icon": {"image": "assets/icons/physical_fist_samuel_cut.png", "image_kind": "emblem", "image_size": 0.8, "nudge": [0, 12]}},
+  "physical_andreas": {"type": "physical", "character": "Andreas", "icon": {"image": "assets/icons/andreas_bone_hand_samuel_cut.png", "image_kind": "emblem", "image_size": 1.0, "nudge": [0, 26]}}
+ },
+ "types": {
+  "psychic": {
+   "name": "PSYCHIC",
+   "out_name": "psychic",
+   "palette": {
+    "frame": [
+     [1, "#120322"],
+     [5, "#120425"],
+     [15, "#150625"],
+     [30, "#17072e"],
+     [50, "#200938"],
+     [70, "#38144b"],
+     [85, "#633778"],
+     [95, "#ad61b7"],
+     [99.5, "#e49eea"]
+    ],
+    "box": "#7d547b",
+    "banner": "#44284a",
+    "art": ["#3e3654", "#5e5574", "#7f6f96"],
+    "accent": "#e6a3ed"
+   },
+   "texture": {
+    "preset": "nebula",
+    "warp": 70,
+    "streaks": 0.4,
+    "stars": 1800,
+    "image": "assets/chrome/frames/psychic_frame.png"
+   },
+   "art": {
+    "dim": 0.6,
+    "image": "assets/chrome/frames/psychic_frame.png"
+   },
+   "icon": {
+    "source": "assets/blanks/psychic_gold.jpg",
+    "centre": "ring",
+    "nudge": [0, 0],
+    "image": "assets/icons/psychic_icon.png",
+    "image_size": 1.06,
+    "mirror_left": true
+   }
+  },
+  "magic": {
+   "name": "MAGIC",
+   "out_name": "magic",
+   "palette": {
+    "frame": [
+     [1, "#050000"],
+     [5, "#090100"],
+     [15, "#100000"],
+     [30, "#120202"],
+     [50, "#1b0100"],
+     [70, "#2b0101"],
+     [85, "#470d0b"],
+     [95, "#952215"],
+     [99.5, "#d27461"]
+    ],
+    "box": "#420907",
+    "banner": "#210301",
+    "art": ["#220602", "#370f0d", "#5e1411"],
+    "accent": "#d5856c"
+   },
+   "texture": {
+    "preset": "nebula",
+    "warp": 70,
+    "streaks": 0.4,
+    "embers": 2600,
+    "ember_colour": "#ff963c",
+    "image": "assets/chrome/frames/magic_frame.png"
+   },
+   "art": {
+    "dim": 0.6,
+    "image": "assets/chrome/frames/magic_frame.png"
+   },
+   "icon": {
+    "source": "assets/blanks/magic_gold.jpg",
+    "fallback": "assets/blanks/magic_gold.jpg",
+    "centre": "star_tips",
+    "nudge": [0, 0],
+    "image": "assets/icons/magic_icon.png",
+    "image_size": 1.06
+   }
+  },
+  "physical": {
+   "name": "PHYSICAL",
+   "out_name": "physical",
+   "palette": {
+    "frame": [
+     [1, "#1b1a08"],
+     [5, "#1d1c0a"],
+     [15, "#211e0b"],
+     [30, "#24230e"],
+     [50, "#2b2910"],
+     [70, "#393817"],
+     [85, "#626034"],
+     [95, "#9a9856"],
+     [99.5, "#ceca90"]
+    ],
+    "box": "#73713a",
+    "banner": "#42421d",
+    "art": ["#403e27", "#6a6641", "#a29c6c"],
+    "accent": "#d1cd93"
+   },
+   "texture": {
+    "preset": "storm",
+    "warp": 80,
+    "streaks": 0.5,
+    "filaments": 1.4,
+    "image": "assets/chrome/frames/physical_frame.png"
+   },
+   "art": {
+    "dim": 0.5,
+    "image": "assets/chrome/frames/physical_frame.png"
+   },
+   "icon": {
+    "source": "assets/blanks/physical_gold.jpg",
+    "centre": "ring",
+    "nudge": [0, 12],
+    "image": "assets/icons/physical_fist_samuel_cut.png",
+    "image_kind": "emblem",
+    "image_size": 0.9,
+    "mirror_right": true
+   }
+  },
+  "shadow": {
+   "name": "SHADOW",
+   "out_name": "shadow",
+   "palette": {
+    "frame": [
+     [1, "#000004"],
+     [5, "#010005"],
+     [15, "#010107"],
+     [30, "#00030a"],
+     [50, "#030408"],
+     [70, "#050811"],
+     [85, "#0f151f"],
+     [95, "#29364a"],
+     [99.5, "#6a7b94"]
+    ],
+    "box": "#11101c",
+    "banner": "#0b0a10",
+    "art": ["#020202", "#090a0f", "#141d26"],
+    "accent": "#9aa8c8"
+   },
+   "texture": {
+    "preset": "nebula",
+    "warp": 90,
+    "streaks": 0.5,
+    "stars": 1500,
+    "star_size": 0.9,
+    "image": "assets/chrome/frames/shadow_frame.png"
+   },
+   "art": {
+    "dim": 1.0,
+    "image": "assets/chrome/frames/shadow_frame.png"
+   },
+   "icon": {
+    "source": "assets/blanks/shadow_gold.jpg",
+    "centre": "ring",
+    "nudge": [0, 0],
+    "scale_to_ring": false,
+    "image": "assets/icons/shadow_icon.png",
+    "image_size": 1.06
+   }
+  },
+  "religion": {
+   "name": "RELIGION",
+   "out_name": "religion",
+   "palette": {
+    "frame": [
+     [1, "#6c4515"],
+     [5, "#7b511c"],
+     [15, "#a1784a"],
+     [30, "#b18b5a"],
+     [50, "#c0b3a1"],
+     [70, "#d1c2ad"],
+     [85, "#e4cda3"],
+     [95, "#eadab9"],
+     [99.5, "#f9e7b9"]
+    ],
+    "box": "#cc932d",
+    "banner": "#98651c",
+    "art": ["#a67a49", "#d7c5a8", "#f9eaba"],
+    "accent": "#fff3d0"
+   },
+   "texture": {
+    "preset": "radiant",
+    "warp": 60,
+    "rays": 0.6,
+    "image": "assets/chrome/frames/religion_frame.png"
+   },
+   "art": {
+    "dim": 0.7,
+    "image": "assets/chrome/frames/religion_frame.png"
+   },
+   "icon": {
+    "source": "assets/blanks/religion_gold.jpg",
+    "centre": "ring",
+    "nudge": [0, 0],
+    "scale_to_ring": false,
+    "image": "assets/icons/religion_icon.png",
+    "image_size": 1.06
+   }
+  },
+  "chivalry": {
+   "name": "CHIVALRY",
+   "out_name": "chivalry",
+   "palette": {
+    "frame": [
+     [1, "#0a152c"],
+     [5, "#0d1b38"],
+     [15, "#101f3e"],
+     [30, "#152848"],
+     [50, "#193862"],
+     [70, "#1c4579"],
+     [85, "#264f7d"],
+     [95, "#4f8eaf"],
+     [99.5, "#a9c4dc"]
+    ],
+    "box": "#12366a",
+    "banner": "#0f1f3d",
+    "art": ["#09152d", "#1a355d", "#5f7fa6"],
+    "accent": "#f0c878"
+   },
+   "texture": {
+    "preset": "nebula",
+    "warp": 70,
+    "streaks": 0.4,
+    "stars": 1400,
+    "image": "assets/chrome/frames/chivalry_frame.png"
+   },
+   "art": {
+    "dim": 0.6,
+    "image": "assets/chrome/frames/chivalry_frame.png"
+   },
+   "icon": {
+    "source": "assets/blanks/chivalry_gold.jpg",
+    "centre": "ring",
+    "nudge": [0, 0],
+    "image": "assets/icons/chivalry_icon.png",
+    "image_size": 1.06,
+    "mirror_right": true
+   }
+  },
+  "german": {
+   "name": "GERMAN",
+   "out_name": "german_equipment",
+   "palette_source": "german_equipment",
+   "palette": {
+    "frame": [
+     [0, "#2c381d"],
+     [15, "#334022"],
+     [30, "#364325"],
+     [50, "#394628"],
+     [70, "#3b4928"],
+     [85, "#3f4d2c"],
+     [100, "#46552f"]
+    ],
+    "box": "#404b2e",
+    "banner": "#374425",
+    "art": ["#364325", "#384527", "#3b482a"],
+    "accent": "#c8c8b0"
+   },
+   "texture": {
+    "preset": "fabric",
+    "weave": 0.35,
+    "weave_px": 3.4,
+    "mottle": 1.0
+   },
+   "art": {
+    "dim": 0.8
+   },
+   "icon": {
+    "source": "assets/blanks/german_equipment_gold.jpg",
+    "centre": "bbox",
+    "nudge": [0, 0],
+    "image": "assets/icons/german_icon.png",
+    "image_size": 0.95
+   }
+  },
+  "soviet": {
+   "name": "SOVIET",
+   "out_name": "soviet_equipment",
+   "palette_source": "soviet_equipment",
+   "palette": {
+    "frame": [
+     [0, "#b80c11"],
+     [15, "#c80e13"],
+     [30, "#cb1116"],
+     [50, "#d21116"],
+     [70, "#d41318"],
+     [85, "#d7141a"],
+     [100, "#dd1a20"]
+    ],
+    "box": "#a50b0d",
+    "banner": "#b30d12",
+    "art": ["#d20f17", "#d71017", "#d91217"],
+    "accent": "#efc183"
+   },
+   "texture": {
+    "preset": "fabric",
+    "weave": 0.3,
+    "weave_px": 3.4,
+    "mottle": 0.8
+   },
+   "art": {
+    "dim": 0.6
+   },
+   "icon": {
+    "source": "assets/blanks/soviet_equipment_gold.jpg",
+    "centre": "bbox",
+    "nudge": [0, 0],
+    "image": "assets/icons/soviet_icon.png",
+    "image_size": 0.95
+   }
+  }
+ }
+}

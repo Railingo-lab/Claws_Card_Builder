@@ -14,6 +14,7 @@ import json
 import os
 import queue
 import random
+import sys
 import threading
 import time
 import tkinter as tk
@@ -725,7 +726,13 @@ class App:
         self.status.set(f"Saved {name}.png (+ its settings) in exports\\_REVIEW\\blank_builder_preview.")
 
     def open_out(self):
-        os.startfile(self.out_dir or (bb.ROOT / "exports" / "_REVIEW"))
+        d = self.out_dir or (bb.ROOT / "exports" / "_REVIEW")
+        if os.name == "nt":
+            os.startfile(d)
+        else:  # Linux: xdg-open, macOS: open (CardStudio_Linux)
+            import subprocess
+            subprocess.Popen(["open" if sys.platform == "darwin" else "xdg-open", str(d)],
+                             stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
     def poll(self):
         try:
@@ -790,7 +797,10 @@ def main():
     try:
         root.state("zoomed")                       # fill the screen on Windows
     except tk.TclError:
-        pass
+        try:
+            root.attributes("-zoomed", True)       # the Linux (X11) spelling
+        except tk.TclError:
+            pass
     App(root)
     root.mainloop()
 
